@@ -9,20 +9,23 @@ class FileDetailsConstructors
     DateTime createdDateTime = DateTime.Now;
 
 
-    public FileDetailsConstructors()
+
+    // pass the multi parameters to the constuctor and check.
+    public FileDetailsConstructors(string resumeName)
     {
         ///Code here..
         ///
         Console.WriteLine("File object created");
         Console.WriteLine(this.filename); // "Student1_Resume.docx"
 
-        this.filename = "Sam_reusme.docx";
+        //this.filename = "Sam_reusme.docx";
+        this.filename = resumeName;
 
     }
 
     static void Main()
     {
-        FileDetailsConstructors file1 = new FileDetailsConstructors();
+        FileDetailsConstructors file1 = new FileDetailsConstructors("Studnet2_resume.docx");
 
         //Note : i have changed the filename inside of the constrcutor.
 

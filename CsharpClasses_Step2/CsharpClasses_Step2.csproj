@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>FileDetailsConstructors</StartupObject>
+    <StartupObject>ConstAndReadOnly</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -51,6 +51,12 @@
     <Compile Include="3.PropertiesDemo.cs" />
     <Compile Include="4.ClassArrayAndPublicDemos.cs" />
     <Compile Include="5.Constructors.cs" />
+    <Compile Include="6.ConstandReadOnlyDemo.cs" />
+    <Compile Include="7.Namespaces\1.AllFiles.cs" />
+    <Compile Include="7.Namespaces\2.ExcelFilesDemo.cs" />
+    <Compile Include="7.Namespaces\2.PDFFilesDemo.cs" />
+    <Compile Include="7.Namespaces\4.WordFilesDemo.cs" />
+    <Compile Include="7.Namespaces\5.MainProgram.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
