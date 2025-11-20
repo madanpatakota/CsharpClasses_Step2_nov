@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>ConstAndReadOnly</StartupObject>
+    <StartupObject>CsharpClasses_Step2.Logger</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -57,10 +57,15 @@
     <Compile Include="7.Namespaces\2.PDFFilesDemo.cs" />
     <Compile Include="7.Namespaces\4.WordFilesDemo.cs" />
     <Compile Include="7.Namespaces\5.MainProgram.cs" />
+    <Compile Include="8.StaticClass.cs" />
+    <Compile Include="9.Logger.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="9.Inheritance\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
