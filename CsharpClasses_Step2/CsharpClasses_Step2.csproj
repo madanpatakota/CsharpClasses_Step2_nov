@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>CsharpClasses_Step2.Logger</StartupObject>
+    <StartupObject>CTM.Program</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -46,6 +46,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="10.Inheritance\1.ClassInheritance.cs" />
+    <Compile Include="10.Inheritance\2.InterfaceInheritance.cs" />
+    <Compile Include="11.Implementation\TVControlSystem.cs" />
+    <Compile Include="12.Abstraction\Vehicle.cs" />
+    <Compile Include="13.Polymorphism\1.CompileTimePolymorphism.cs" />
     <Compile Include="2.FieldsBasics _NonStatic.cs" />
     <Compile Include="1.FieldsBasics_Static.cs" />
     <Compile Include="3.PropertiesDemo.cs" />
@@ -64,8 +69,6 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="9.Inheritance\" />
-  </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
