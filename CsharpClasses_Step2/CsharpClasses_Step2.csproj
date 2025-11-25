@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>CTM.Program</StartupObject>
+    <StartupObject>RuntimePolyContainer.Program</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -51,6 +51,7 @@
     <Compile Include="11.Implementation\TVControlSystem.cs" />
     <Compile Include="12.Abstraction\Vehicle.cs" />
     <Compile Include="13.Polymorphism\1.CompileTimePolymorphism.cs" />
+    <Compile Include="13.Polymorphism\2.RuntimePolymorpism.cs" />
     <Compile Include="2.FieldsBasics _NonStatic.cs" />
     <Compile Include="1.FieldsBasics_Static.cs" />
     <Compile Include="3.PropertiesDemo.cs" />
