@@ -44,8 +44,6 @@ namespace CsharpClasses_Step2
            string[] customerNames =  StaticClassDemo.getNames();
 
 
-
-
         }
 
     }
